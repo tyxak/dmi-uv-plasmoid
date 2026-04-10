@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Id": "dmi.uv",
+        "Name": "DMI UV-indeks",
+        "Description": "Viser dagens UV-indeks fra DMI",
+        "Version": "1.0",
+        "Authors": [{"Name": "jaove"}],
+        "Category": "Utilities",
+        "ServiceTypes": ["Plasma/Applet"]
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
